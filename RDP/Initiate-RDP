@@ -1,0 +1,49 @@
+Version: 1.0
+Author: Your Name
+
+A feature-rich, standalone RDP connection tool built in PowerShell with GUI. Designed to simplify server management, connectivity testing, and RDP access for administrators.
+
+📌 Features
+1. Server Management
+
+Add, remove, and manage multiple RDP servers.
+
+Mark servers as favorites ⭐ to appear at the top of the list.
+
+Store notes/description for each server (e.g., purpose, owner, environment).
+
+2. Connectivity
+
+Ping test to check if a server is reachable before connecting.
+
+Continuous ping option to monitor server availability in real-time.
+
+Status updates in the GUI (reachable ✅ or unreachable ❌).
+
+3. RDP Connection
+
+Launch RDP sessions directly from the GUI.
+
+Supports full-screen mode with a checkbox.
+
+Optional auto-reconnect if the session drops.
+
+Saves and auto-fills credentials securely (encrypted per user).
+
+4. Data Management
+
+Export your server list (JSON) to back up or share with colleagues.
+
+Import a JSON file to restore server list or migrate to another machine.
+
+Credentials are encrypted and tied to the current Windows user for security.
+
+5. User Interface
+
+Favorites and notes displayed clearly.
+
+Dark mode 🌙 toggle for comfortable night-time use.
+
+Clean, modern GUI built with Windows Forms.
+
+Buttons and checkboxes for intuitive control of features.
